@@ -1,18 +1,20 @@
 # 疾飞 · 第 39 版与火焰调色室
 
-## [🔥 下载火焰调色室 · 57.4 MB](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/%E7%81%AB%E7%84%B0%E8%B0%83%E8%89%B2%E5%AE%A4.html)
+## [🔥 下载火焰调色室 · ZIP · 39.8 MB](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/docs/downloads/flame-studio.zip)
 
-**[下载第 39 版原版 · 67.9 MB](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/%E7%96%BE%E9%A3%9E-%E7%AC%AC39%E7%89%88.html)**　·　**[查看第 01–38 版](历史版本/README.md)**　·　[制作代码选读](reference/README.md)
+**[下载第 39 版原版 · ZIP · 49.7 MB](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/docs/downloads/jifei-v39.zip)**　·　**[查看第 01–38 版](历史版本/README.md)**　·　[制作代码选读](reference/README.md)
 
-只需下载一个 HTML，用电脑上的 Edge 或 Chrome 打开。**不用装 Python，也不用下载整个仓库。** 如果浏览器显示一大段文字，回到这里，右键点击下载链接，选择「链接另存为」，保留 `.html` 后缀。GitHub 的文件预览页不会运行动画。
+**任选一个 ZIP，解压，双击里面的 HTML。** 建议用电脑上的 Edge 或 Chrome 打开。无需安装 Python 或下载整个仓库。GitHub 预览页不能直接播放动画。
 
-| 想做什么 | 下载哪个文件 |
+| 想做什么 | 选哪个版本 |
 | --- | --- |
-| 给天选换火焰，试试自己的配乐和音效 | [火焰调色室.html](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/%E7%81%AB%E7%84%B0%E8%B0%83%E8%89%B2%E5%AE%A4.html) · 第 39 版画面，第 35 版配乐。可选彩虹渐变、截取 22 秒音乐、调整 26 个分项音效、导出个人版本。 |
-| 看 22 秒最终版，听原来的配乐 | [疾飞-第39版.html](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/%E7%96%BE%E9%A3%9E-%E7%AC%AC39%E7%89%88.html) · 第 39 版原声和画面，共 660 帧。可逐帧查看，单独开关音乐与音效。 |
+| 给天选换火焰，试试自己的配乐和音效 | [火焰调色室](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/docs/downloads/flame-studio.zip) · 第 39 版画面，第 35 版配乐。可选彩虹渐变、截取 22 秒音乐、调整 26 个分项音效、导出个人版本。 |
+| 看 22 秒最终版，听原来的配乐 | [第 39 版原版](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/docs/downloads/jifei-v39.zip) · 第 39 版原声和画面，共 660 帧。可逐帧查看，单独开关音乐与音效。 |
 | 看反冲、手刀和烟雾如何改出来 | [历史版本](历史版本/README.md) · 从第 1 版到第 38 版都能单独下载。 |
 
-第一次打开调色室，可以先暂停，跳到「正面加速」附近，点紫色或彩虹色再播放。选择的音乐和改动都留在自己的浏览器里，刷新会恢复默认。想保留结果，关闭页面前先点「导出我的视频」。导出格式取决于浏览器支持的编码器。
+第一次打开调色室，可以先暂停，点「加速」，选紫色或彩虹色再播放。选择的音乐和改动都留在自己的浏览器里，刷新会恢复默认。想保留结果，关闭页面前先点「导出我的视频」。导出格式取决于浏览器支持的编码器。
+
+想直接拿 HTML，可以右键点击 [火焰调色室.html](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/%E7%81%AB%E7%84%B0%E8%B0%83%E8%89%B2%E5%AE%A4.html) 或 [疾飞-第39版.html](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/%E7%96%BE%E9%A3%9E-%E7%AC%AC39%E7%89%88.html)，选择「链接另存为」，保留 `.html` 后缀。两个 ZIP 各自只装了对应的原文件。
 
 ## 查动作和制作资料
 

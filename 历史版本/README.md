@@ -1,8 +1,8 @@
 # 疾飞 · 历史版本
 
-[返回项目首页](../README.md)　·　[下载火焰调色室](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/%E7%81%AB%E7%84%B0%E8%B0%83%E8%89%B2%E5%AE%A4.html)　·　[下载第 39 版原版](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/%E7%96%BE%E9%A3%9E-%E7%AC%AC39%E7%89%88.html)
+[返回项目首页](../README.md)　·　[下载火焰调色室](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/docs/downloads/flame-studio.zip)　·　[下载第 39 版原版](https://github.com/tst68216-code/flight-kit/raw/refs/heads/main/docs/downloads/jifei-v39.zip)
 
-每一行都是一个独立 HTML。下载后用电脑浏览器打开，版本之间不需要互相安装。第 1–31 版静音，第 32–34 版有音效，从第 35 版开始加入音乐。第 39 版放在仓库根目录，下面也给出了下载链接。
+右键点击表中需要的版本，选择「链接另存为」，保留 `.html` 后缀。如果单击后看到源代码，返回这里用右键保存即可。每一行都是一个独立 HTML。下载后用电脑浏览器打开，版本之间不需要互相安装。第 1–31 版静音，第 32–34 版有音效，从第 35 版开始加入音乐。第 39 版放在仓库根目录，下面也给出了下载链接。
 
 想看特定改动，可以先对比第 4、5 版的加速方向，第 25–27 版的刀身，或第 38、39 版第 491 帧附近的烟雾。表内的时长按每秒 30 帧换算。
 

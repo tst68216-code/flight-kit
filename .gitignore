@@ -10,6 +10,8 @@ __pycache__/
 *.db
 *.log
 *.zip
+!/docs/downloads/flame-studio.zip
+!/docs/downloads/jifei-v39.zip
 *.mp4
 *.webm
 *.mkv
